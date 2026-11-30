@@ -268,8 +268,8 @@
 </li>
 </ol>
 <p>The Minsky cycle is the dynamic process by which the manifold&rsquo;s curvature increases from bounded (stable phase) to unbounded (crisis). Minsky described the economic dynamics; the geometric framework provides the mathematical structure.</p>
-<h2 id="worked-example-the-bear-stearns-collapse-as-curvature-divergence">Worked Example: The Bear Stearns Collapse as Curvature Divergence</h2>
-<p>We now apply the geometric framework to a specific crisis event: the collapse of Bear Stearns in March 2008, six months before the Lehman bankruptcy that triggered the global crisis.</p>
+<h2 id="worked-example-hypothetical-scores-the-bear-stearns-collapse-as-curvature-divergence">Worked Example (hypothetical scores): The Bear Stearns Collapse as Curvature Divergence</h2>
+<p>We now apply the geometric framework to a specific crisis event: the collapse of Bear Stearns in March 2008, six months before the Lehman bankruptcy that triggered the global crisis. The event is real; the nine scores, the coupling coefficients and the size of the perturbation below are hypothetical values chosen for the illustration. They are not estimated from data, and no curvature is computed, so the example illustrates the chapter&rsquo;s reading and is not evidence for it.</p>
 <h3 id="pre-crisis-state-january-2008">Pre-Crisis State (January 2008)</h3>
 <p>Bear Stearns&rsquo;s position on the decision manifold, evaluated across all nine dimensions:</p>
 <p>$$\mathbf{a}_{\text{Bear}} = (a_1, a_2, a_3, a_4, a_5, a_6, a_7, a_8, a_9)$$</p>
@@ -285,7 +285,7 @@
 <li>$d_9 = -1.6$ (very low): Bear&rsquo;s balance sheet was opaque even by investment bank standards. Leverage ratio of 33:1. Exposure to mortgage securities poorly disclosed.</li>
 </ul>
 <h3 id="the-metric-structure">The Metric Structure</h3>
-<p>The metric tensor for Bear Stearns, estimated from the covariance of the firm&rsquo;s recent performance across dimensions:</p>
+<p>The metric tensor for Bear Stearns, as the illustration posits it (no covariance is estimated here):</p>
 <p>The critical feature is the off-diagonal coupling. Bear&rsquo;s $d_1$ (profitability) was tightly coupled to $d_5$ (counterparty trust), because Bear depended on overnight repo financing &ndash; loans that had to be rolled over every 24 hours, based entirely on counterparties&rsquo; willingness to lend. The coupling coefficient $g_{15}$ was extremely large: a small change in counterparty trust produced a large change in funding cost.</p>
 <p>Similarly, $d_5$ (trust) was tightly coupled to $d_9$ (information quality), because the opacity of Bear&rsquo;s balance sheet meant that counterparties&rsquo; trust was not based on verified information but on assumption and habit. The coupling coefficient $g_{59}$ was large: any deterioration in information quality would immediately destroy trust.</p>
 <h3 id="the-perturbation-march-10-14-2008">The Perturbation (March 10-14, 2008)</h3>
@@ -352,12 +352,12 @@
 </tr>
 </tbody>
 </table>
-<p>The table reveals the cascade structure: the perturbation entered on $d_9$, propagated to $d_5$ through the $g_{59}$ coupling, propagated to $d_1$ through the $g_{15}$ coupling, and then fed back through the full coupling structure to drive all three dimensions to extremes simultaneously.</p>
-<p>The amplification factor: a rumor (a perturbation of perhaps 0.1 standard deviations on $d_9$) destroyed a firm with <span class="currency">&#36;</span>400 billion in assets in five days. The ratio of response to perturbation exceeds $10^4$. This amplification is possible only in a region of extreme curvature &ndash; and the curvature was extreme because the pre-crisis manifold had been deformed by the housing bubble&rsquo;s dimensional divergence.</p>
+<p>The table illustrates the cascade structure the framework posits: the perturbation entered on $d_9$, propagated to $d_5$ through the $g_{59}$ coupling, propagated to $d_1$ through the $g_{15}$ coupling, and then fed back through the full coupling structure to drive all three dimensions to extremes simultaneously.</p>
+<p>The amplification factor: a rumor (taken in the illustration as a perturbation of 0.1 standard deviations on $d_9$) destroyed a firm with <span class="currency">&#36;</span>400 billion in assets in five days. On that assumption the ratio of response to perturbation exceeds $10^4$. The chapter reads such amplification as the mark of a region of extreme curvature, produced by the housing bubble&rsquo;s dimensional divergence; no curvature was measured, and the reading is the chapter&rsquo;s proposal.</p>
 <h3 id="what-scalar-analysis-missed">What Scalar Analysis Missed</h3>
 <p>A $d_1$-only analysis of Bear Stearns would have shown: record revenue, stable earnings, adequate capital ratios. The firm &ldquo;passed&rdquo; every scalar test of financial health in January 2008. Two months later, it was bankrupt.</p>
 <p>The scalar analysis failed because the dimensions that drove the collapse &ndash; $d_5$ (counterparty trust) and $d_9$ (balance sheet transparency) &ndash; do not appear in standard financial metrics. Return on equity, earnings per share, book value, revenue growth &ndash; these are all $d_1$ projections. They cannot detect the fragility encoded in $d_5$ and $d_9$, and they cannot predict the cross-dimensional cascade that propagates a $d_9$ rumor into a $d_1$ bankruptcy.</p>
-<p>A tensor analysis &ndash; tracking all nine dimensions and their cross-couplings &ndash; would have identified Bear Stearns as a firm with a highly deformed manifold: strong on $d_1$ but catastrophically weak on $d_5$ and $d_9$, with large coupling coefficients $g_{15}$ and $g_{59}$ that made the firm vulnerable to exactly the kind of trust-information cascade that destroyed it. The geometric framework does not predict the timing of the collapse, but it identifies the <em>structure</em> of the vulnerability with precision.</p>
+<p>A tensor analysis &ndash; tracking all nine dimensions and their cross-couplings &ndash; would have identified Bear Stearns as a firm with a highly deformed manifold: strong on $d_1$ but catastrophically weak on $d_5$ and $d_9$, with large coupling coefficients $g_{15}$ and $g_{59}$ that made the firm vulnerable to exactly the kind of trust-information cascade that destroyed it. The geometric framework does not predict the timing of the collapse; the illustration shows the <em>structure</em> of vulnerability it would look for, which no retrospective measurement here has tested.</p>
 <hr />
 <h2 id="117-implications-for-crisis-prevention">11.7 Implications for Crisis Prevention</h2>
 <h3 id="monitoring-the-full-metric">Monitoring the Full Metric</h3>
