@@ -50,7 +50,7 @@ March 2026
 | Finding | Source |
 |---------|--------|
 | Nash equilibrium is the scalar projection of BGE (Theorem 21) | eris-econ |
-| Loss aversion varies 1.0–3.53 with dimensional activation (contradicts constant λ) | eris-econ |
+| Loss aversion varies 1.0–3.53 with dimensional activation in the eris-econ model (an in-sample calibration, not a held-out test; Chapter 4) | eris-econ |
 | 16/16 aggregate behavioral targets reproduced at 2.70% MAE (in-sample calibration benchmark) | eris-econ validation |
 | Kahneman & Tversky 17 problems: 13/17 predicted (76%) | eris-econ |
 | Cross-cultural ultimatum offers explained by metric variation | Henrich et al. data |

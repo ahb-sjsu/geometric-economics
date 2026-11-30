@@ -179,7 +179,7 @@ The transition from "keep promise" to "break promise" crosses a social-norm boun
 
 ### The Sacred-Value Boundary
 
-Certain goods are *incommensurable* -- no monetary offer can compensate for their loss. "How much to sell your child?" has $\beta = \infty$ along the cultural-taboo dimension. Tetlock's "forbidden tradeoffs" are precisely the infinite-weight boundaries on the decision manifold. These boundaries are not irrational -- they reflect a structural feature of the manifold: certain transitions are not on any finite-weight path.
+Certain goods are treated as *incommensurable* -- as if no monetary offer could compensate for their loss. The framework models "How much to sell your child?" with $\beta = \infty$ along the cultural-taboo dimension, and reads Tetlock's "forbidden tradeoffs" as infinite-weight boundaries on the decision manifold. On that reading the boundaries are not irrational -- they reflect a structural feature of the manifold: certain transitions are not on any finite-weight path. Whether sacred-value boundaries are infinite, and not merely very high, is open and has not been tested (Conjecture 16.1; Prediction 4 of Section 16.4).
 
 ### The Market-Norm / Social-Norm Boundary
 

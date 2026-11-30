@@ -92,7 +92,7 @@ Consistent with the Geometric Series. Where domain-specific notation extends the
 |---|---|---|
 | $\det(\Sigma)$ | Determinant of covariance matrix; $\to 0$ at singularity | Ch. 11 |
 | $\det(g_{\mu\nu})$ | Determinant of metric tensor; $\to \infty$ at singularity | Ch. 11 |
-| $\lambda$ | Loss aversion coefficient (varies 1.0--3.53) | Ch. 4 |
+| $\lambda$ | Loss aversion coefficient (1.0--3.53 in the eris-econ calibration, in sample) | Ch. 4 |
 
 ## Conventions
 

@@ -132,7 +132,7 @@ $$u_i(s_i^*, s_{-i}^*) \geq u_i(s_i, s_{-i}^*) \quad \forall \, s_i \in S_i, \; 
 
 **Definition A.13 (Finsler Metric).** A *Finsler metric* on a manifold $M$ is a smooth function $F: TM \to \mathbb{R}_{\geq 0}$ that is positively homogeneous of degree 1 in each fiber ($F(x, \lambda v) = \lambda F(x, v)$ for $\lambda > 0$) and strictly convex in $v$. Unlike a Riemannian metric, a Finsler metric need not satisfy $F(x, v) = F(x, -v)$.
 
-*Economic interpretation*: Loss aversion makes the economic metric asymmetric: the cost of moving from state $A$ to state $B$ (a gain) differs from the cost of moving from $B$ to $A$ (a loss of the same magnitude). This asymmetry is naturally modeled by a Finsler metric (Chapter 4). The loss aversion coefficient $\lambda$ --- which varies between 1.0 and 3.53 with dimensional activation in the eris-econ validation --- quantifies the degree of asymmetry.
+*Economic interpretation*: Loss aversion makes the economic metric asymmetric: the cost of moving from state $A$ to state $B$ (a gain) differs from the cost of moving from $B$ to $A$ (a loss of the same magnitude). This asymmetry is naturally modeled by a Finsler metric (Chapter 4). The loss aversion coefficient $\lambda$ --- which varies between 1.0 and 3.53 with dimensional activation in the eris-econ calibration (in sample, not a held-out test) --- quantifies the degree of asymmetry.
 
 ---
 

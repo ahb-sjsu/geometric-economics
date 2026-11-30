@@ -435,7 +435,7 @@ The BGE framework resolves a collection of "anomalies" that game theory has cata
 
 5. **Third-party punishment**: Observers who are not directly affected by an unfair transaction will pay money to punish the offender. Nash on $d_1$ predicts no punishment (it is costly with no monetary return). BGE predicts punishment through $d_3$ (fairness norm enforcement) and $d_8$ (legitimacy maintenance).
 
-In each case, the BGE prediction follows from the manifold structure: identify the active dimensions, compute the edge weights, solve for the equilibrium. The prediction is *derived*, not fitted. The framework says: tell me the active dimensions and their weights, and I will tell you the equilibrium.
+In each case, the BGE account follows from the manifold structure: identify the active dimensions, compute the edge weights, solve for the equilibrium. Each account is a reconstruction: the active dimensions and their weights are chosen to fit the games, and the calibration benchmark is in sample (Section 16.1). The out-of-sample test of the published calibration, the stake invariance of ultimatum offers in Andersen et al. (2011), failed (`experiments/papers/boundary/prereg-boundary-v1.md`, Section 1; *Geometric Ethics* §20.7). The framework says: tell me the active dimensions and their weights, and I will tell you the equilibrium.
 
 ### What BGE Does Not Claim
 

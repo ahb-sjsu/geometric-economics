@@ -138,9 +138,9 @@ The four pathologies of Chapter 10 apply to regulation itself — the regulators
 
 ## 14.6 Repugnant Markets as Topological Constraints
 
-**Proposition 14.1 (Repugnant Markets as Manifold Disconnection).** **[Conditional Theorem.]** Roth's concept of "repugnant markets" — transactions that are economically efficient but socially prohibited (organ sales, mercenary contracts, child adoption markets) — corresponds to transactions whose Bond geodesic cost is infinite: $w_{\text{repugnant}} = \infty$ because $\beta_{\text{sacred}} = \infty$. No monetary compensation can offset an infinite boundary penalty.
+**Proposition 14.1 (Repugnant Markets as Manifold Disconnection).** **[Conditional Theorem.]** *If* sacred-value boundaries carry $\beta_{\text{sacred}} = \infty$, Roth's concept of "repugnant markets" — transactions that are economically efficient but socially prohibited (organ sales, mercenary contracts, child adoption markets) — corresponds to transactions whose Bond geodesic cost is infinite: $w_{\text{repugnant}} = \infty$. No monetary compensation can offset an infinite boundary penalty. The condition is the open question of Section 16.2 (Conjecture 16.1) and Prediction 4 of Section 16.4, and it has not been tested.
 
-This is not a preference. It is a topological feature of the decision manifold. Certain goods are not on the same connected component as monetary goods in the agent's decision complex. No path connects "my kidney" to "dollars" because the sacred-value boundary has infinite weight. Market design cannot "fix" repugnant markets because the problem is not a market failure — it is a topological disconnection.
+Under that condition the prohibition is not a preference but a topological feature of the decision manifold. Certain goods would not be on the same connected component as monetary goods in the agent's decision complex, and no path would connect "my kidney" to "dollars", because the sacred-value boundary would have infinite weight. Market design could not then "fix" repugnant markets, because the problem would not be a market failure but a topological disconnection. If the boundary is high but finite, a large enough offer crosses it (Figure 16.1).
 
 ## 14.7 Antitrust as Curvature Monopoly Prevention
 
